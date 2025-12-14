@@ -1,0 +1,5 @@
+{
+  "name": "CryptoStream",
+  "description": "A high-performance, client-side cryptographic pipeline tool inspired by CyberChef. Secure, modular, and built for modern browsers.",
+  "requestFramePermissions": []
+}
